@@ -1,0 +1,14 @@
+package com.multithreading;
+
+public class Sleep {
+
+	public static void main(String[] args) throws InterruptedException {
+		for(int i=10;i>=1;i--) {
+			System.out.println("value:" +i);
+			Thread.sleep(1000);
+		}
+		System.out.println("Time is Up");
+
+	}
+
+}
